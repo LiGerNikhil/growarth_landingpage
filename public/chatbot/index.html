@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot - Growarth Capita</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Chatbot Container -->
+    <div id="chatbot-container">
+        <!-- Chat Toggle Button -->
+        <button id="chat-toggle" class="chat-toggle-btn">
+            <i class="fas fa-comments"></i>
+            <span class="chat-badge">1</span>
+        </button>
+
+        <!-- Chat Window -->
+        <div id="chat-window" class="chat-window">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chat-header-text">
+                        <h3>Loan Assistant</h3>
+                        <p class="status-indicator">
+                            <span class="status-dot"></span>
+                            Online - Ready to help
+                        </p>
+                    </div>
+                </div>
+                <button id="close-chat" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Chat Messages Area -->
+            <div id="chat-messages" class="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>👋 Hello! I'm your loan assistant at Growarth Capita. I can help you with:</p>
+                        <ul>
+                            <li>Loan information and eligibility</li>
+                            <li>Interest rates and tenure</li>
+                            <li>Company details and contact info</li>
+                            <li>Application process</li>
+                        </ul>
+                        <p>How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <button class="quick-action-btn" data-query="What loans do you offer?">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    Loan Types
+                </button>
+                <button class="quick-action-btn" data-query="What is your office address?">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Office Location
+                </button>
+                <button class="quick-action-btn" data-query="How can I contact you?">
+                    <i class="fas fa-phone"></i>
+                    Contact Info
+                </button>
+                <button class="quick-action-btn" data-query="personal loan eligibility">
+                    <i class="fas fa-user-check"></i>
+                    Eligibility
+                </button>
+            </div>
+
+            <!-- Chat Input Area -->
+            <div class="chat-input-area">
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="chat-input" 
+                        placeholder="Type your message here..."
+                        maxlength="500"
+                    >
+                    <button id="send-btn" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span class="char-count">0 / 500</span>
+                    <span class="powered-by">Powered by AI</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content (Demo) -->
+    <div class="demo-content">
+        <h1>Growarth Capita - AI Chatbot Demo</h1>
+        <p>This is a demonstration of the AI chatbot. Click the chat button in the bottom right to start a conversation.</p>
+        
+        <div class="demo-section">
+            <h2>Try asking:</h2>
+            <ul>
+                <li>"What loans do you offer?"</li>
+                <li>"Personal loan interest rate?"</li>
+                <li>"What is your office address?"</li>
+                <li>"How can I contact you?"</li>
+                <li>"Business loan eligibility?"</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
